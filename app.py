@@ -597,7 +597,7 @@ elif st.session_state.page == "💸 Financial":
             else: st.info("Tidak ada data pengeluaran (NEEDS, WANTS, SAVINGS) dalam range tanggal ini.")
                  
         with col_fin_bar:
-            st.caption("**Realisasi vs Target Porsi Ideal (Rupiah)**")
+            st.caption("**Realisasi Pengeluaran vs Target Alokasi (Rupiah)**")
             porsi_needs, porsi_wants, porsi_savings = total_pendapatan * 0.5, total_pendapatan * 0.25, total_pendapatan * 0.25
             bar_data = pd.DataFrame({
                 'Kategori': ['NEEDS', 'NEEDS', 'WANTS', 'WANTS', 'SAVINGS', 'SAVINGS'],
