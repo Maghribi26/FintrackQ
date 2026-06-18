@@ -796,7 +796,7 @@ elif st.session_state.page == "📋 Plan & Sizing":
 
     # --- IMPLEMENTASI RUMUS KOREKSI USER ---
     harga_1 = float(buy_price)
-    harga_2 = 200
+    harga_2 = (buy_price + ((last_buy - buy_price) / (rasio_cicil_3 - rasio_cicil_1) * (rasio_cicil_2 - rasio_cicil_1)))
     harga_3 = float(last_buy)
 
     # ... [Sisa kode kalkulasi tabel di bagian atas tetap sama] ...
